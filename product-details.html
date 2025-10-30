@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relief & Repair Moisturizer - Product Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/media.css">
+    <link rel="stylesheet" href="assets/css/product.css">    
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <!-- Announcement Bar -->
+        <div class="announcement-bar">
+            SKIP IT GOOD - FREE SHIPPING OVER $60
+            <span class="close-btn" onclick="this.parentElement.style.display='none'">
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+        </div>
+        <div class="header-container">
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+
+            <!-- Mobile Menu Overlay -->
+            <div class="mobile-menu-overlay"></div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu">
+                <div class="mobile-menu-content">
+                    <div class="mobile-menu-item">
+                        <div class="mobile-menu-header">
+                            <span>SHOP</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="mobile-submenu">
+                            <div class="mobile-submenu-section">
+                                <h4>By Category</h4>
+                                <ul>
+                                    <li><a href="#shop-all">Shop All</a></li>
+                                    <li><a href="#cleansers">Cleansers</a></li>
+                                    <li><a href="#serums">Serums</a></li>
+                                    <li><a href="#moisturizers">Moisturizers</a></li>
+                                    <li><a href="#mists">Mists</a></li>
+                                </ul>
+                            </div>
+                            <div class="mobile-submenu-section">
+                                <h4>By Collection</h4>
+                                <ul>
+                                    <li><a href="#illuminating">Illuminating</a></li>
+                                    <li><a href="#clearing">Clearing</a></li>
+                                    <li><a href="#soothing">Soothing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mobile-menu-item">
+                        <div class="mobile-menu-header">
+                            <span>ABOUT</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="mobile-submenu">
+                            <div class="mobile-submenu-section">
+                                <ul>
+                                    <li><a href="#our-story">Our Story</a></li>
+                                    <li><a href="#our-promise">Our Promise</a></li>
+                                    <li><a href="#our-beliefs">Our Beliefs</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mobile-menu-item">
+                        <a href="#greenery" class="mobile-menu-link">THE GREENERY</a>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="nav-left">
+                <div class="nav-item-wrapper">
+                    <a href="#shop" class="nav-item">
+                        Shop
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-columns">
+                            <div class="dropdown-column">
+                                <h3>By Category</h3>
+                                <ul>
+                                    <li><a href="#shop-all">Shop All</a></li>
+                                    <li><a href="#cleansers">Cleansers</a></li>
+                                    <li><a href="#serums">Serums</a></li>
+                                    <li><a href="#moisturizers">Moisturizers</a></li>
+                                    <li><a href="#mists">Mists</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-column">
+                                <h3>By Collection</h3>
+                                <ul>
+                                    <li><a href="#illuminating">Illuminating</a></li>
+                                    <li><a href="#clearing">Clearing</a></li>
+                                    <li><a href="#soothing">Soothing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-item-wrapper">
+                    <a href="#about" class="nav-item">
+                        About
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-columns">
+                            <div class="dropdown-column">
+                                <ul>
+                                    <li><a href="#our-story">Our Story</a></li>
+                                    <li><a href="#our-promise">Our Promise</a></li>
+                                    <li><a href="#our-beliefs">Our Beliefs</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#greenery">The Greenery</a>
+            </nav>
+
+            <div class="site-logo">
+                <a href="index.html">
+                    <img src="assets/images/Logo.svg" alt="">
+                </a>
+            </div>
+
+            <div class="site-logo-mb">
+                <a href="index.html">
+                    <img src="assets/images/logoMB.svg" alt="">
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <button class="icon-btn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn" aria-label="Account">
+                    <i class="fa-regular fa-circle-user"></i>
+                </button>
+                <button class="icon-btn" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="product-details-page">
+        <!-- Product Layout -->
+        <div class="product-layout">
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+                <div class="thumbnail-list">
+                    <div class="thumbnail active" onclick="changeImage(this, 'assets/images/L&L_Website_lineup1.png')">
+                        <img src="assets/images/L&L_Website_lineup1.png" alt="Product thumbnail 1">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage(this, 'assets/images/L&L_Website_lineup2.png')">
+                        <img src="assets/images/L&L_Website_lineup2.png" alt="Product thumbnail 2">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage(this, 'assets/images/L&L_Website_lineup3.png')">
+                        <img src="assets/images/L&L_Website_lineup3.png" alt="Product thumbnail 3">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage(this, 'assets/images/L&L_Website_lineup1.png')">
+                        <img src="assets/images/L&L_Website_lineup1.png" alt="Product thumbnail 4">
+                    </div>
+                </div>
+                <div class="main-image">
+                    <img id="mainProductImage" src="assets/images/L&L_Website_lineup1.png" alt="Relief & Repair Moisturizer">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-details-info">
+                <h1 class="product-title">Relief & Repair Moisturizer</h1>
+                
+                <div class="product-rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <span class="rating-text">From 52 reviews (4.2/5)</span>
+                </div>
+
+                <div class="product-price-large">$9.00</div>
+
+                <p class="product-description">
+                    A moisturizer for dry skin and skin that specially hydrates and soothes. 
+                    Formulated with natural botanical extracts and essential vitamins to restore 
+                    your skin's natural moisture barrier. Perfect for daily use and suitable for 
+                    all skin types.
+                </p>
+
+                <div class="product-actions">
+                    <div class="quantity-selector">
+                        <button class="quantity-btn" onclick="decreaseQuantity()">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity-value" id="quantity">1</span>
+                        <button class="quantity-btn" onclick="increaseQuantity()">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="key-benefits-section">
+                    <h3 class="key-benefits-title">Key Benefits</h3>
+                    <ul class="benefits-list">
+                        <li class="benefit-item">
+                            <i class="fas fa-check benefit-icon"></i>
+                            Deep hydration for up to 24 hours
+                        </li>
+                        <li class="benefit-item">
+                            <i class="fas fa-check benefit-icon"></i>
+                            Soothes and calms irritated skin
+                        </li>
+                        <li class="benefit-item">
+                            <i class="fas fa-check benefit-icon"></i>
+                            100% natural and organic ingredients
+                        </li>
+                        <li class="benefit-item">
+                            <i class="fas fa-check benefit-icon"></i>
+                            Cruelty-free and vegan certified
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+            <div class="tabs-header">
+                <button class="tab-btn active" onclick="switchTab(event, 'description')">Description</button>
+                <button class="tab-btn" onclick="switchTab(event, 'ingredients')">Ingredients</button>
+                <button class="tab-btn" onclick="switchTab(event, 'reviews')">Reviews</button>
+                <button class="tab-btn" onclick="switchTab(event, 'usage')">How to Use</button>
+            </div>
+
+            <div id="description" class="tab-content active">
+                <h3 class="tab-heading">Product Description</h3>
+                <p class="tab-paragraph">
+                    Our Relief & Repair Moisturizer is specially formulated to provide intense hydration 
+                    and soothing relief for dry, sensitive skin. This luxurious cream absorbs quickly 
+                    without leaving a greasy residue, making it perfect for daily use.
+                </p>
+                <p class="tab-paragraph">
+                    Enriched with natural botanical extracts including aloe vera, chamomile, and calendula, 
+                    this moisturizer helps restore your skin's natural moisture barrier while providing 
+                    long-lasting hydration. The gentle formula is free from harsh chemicals, parabens, 
+                    and artificial fragrances.
+                </p>
+                <p class="tab-paragraph-last">
+                    Suitable for all skin types, including sensitive skin. Dermatologically tested 
+                    and clinically proven to improve skin hydration by up to 72% after just one week of use.
+                </p>
+            </div>
+
+            <div id="ingredients" class="tab-content">
+                <h3 class="ingredients-heading">Key Ingredients</h3>
+                <div class="ingredients-list">
+                    <div class="ingredient-item">
+                        <h4>Aloe Vera Extract</h4>
+                        <p>Natural moisturizer that soothes and hydrates the skin while reducing inflammation.</p>
+                    </div>
+                    <div class="ingredient-item">
+                        <h4>Hyaluronic Acid</h4>
+                        <p>Powerful humectant that can hold up to 1000x its weight in water for deep hydration.</p>
+                    </div>
+                    <div class="ingredient-item">
+                        <h4>Vitamin E</h4>
+                        <p>Antioxidant that protects skin from environmental damage and supports skin repair.</p>
+                    </div>
+                    <div class="ingredient-item">
+                        <h4>Chamomile Extract</h4>
+                        <p>Calming botanical that reduces redness and soothes sensitive, irritated skin.</p>
+                    </div>
+                    <div class="ingredient-item">
+                        <h4>Shea Butter</h4>
+                        <p>Rich emollient that provides intense moisture and helps restore the skin barrier.</p>
+                    </div>
+                    <div class="ingredient-item">
+                        <h4>Jojoba Oil</h4>
+                        <p>Lightweight oil that mimics skin's natural sebum for balanced hydration.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="reviews" class="tab-content">
+                <div class="reviews-summary">
+                    <div class="average-rating">
+                        <div class="big-number">4.2</div>
+                        <div class="stars average-rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p class="average-rating-text">Based on 52 reviews</p>
+                    </div>
+                    <div class="reviews-summary-flex">
+                        <h3 class="reviews-heading">Customer Reviews</h3>
+                        <p class="reviews-description">
+                            Our customers love this product! See what they have to say about their experience 
+                            with the Relief & Repair Moisturizer.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div>
+                            <div class="reviewer-name">Sarah Johnson</div>
+                            <div class="stars review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-date">2 weeks ago</div>
+                    </div>
+                    <p class="review-text">
+                        Amazing product! My skin has never felt so soft and hydrated. The texture is perfect 
+                        and it absorbs quickly without any greasy feeling. Highly recommend!
+                    </p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div>
+                            <div class="reviewer-name">Michael Chen</div>
+                            <div class="stars review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-date">1 month ago</div>
+                    </div>
+                    <p class="review-text">
+                        Great moisturizer for daily use. I have sensitive skin and this product doesn't 
+                        cause any irritation. The only reason I'm giving 4 stars is the price point.
+                    </p>
+                </div>
+
+                <div class="review-item">
+                    <div class="review-header">
+                        <div>
+                            <div class="reviewer-name">Emily Rodriguez</div>
+                            <div class="stars review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-date">3 weeks ago</div>
+                    </div>
+                    <p class="review-text">
+                        This is my third bottle! Love how it makes my skin feel. The natural ingredients 
+                        are a huge plus for me. Will continue to repurchase.
+                    </p>
+                </div>
+            </div>
+
+            <div id="usage" class="tab-content">
+                <h3 class="usage-heading">How to Use</h3>
+                <div class="usage-steps">
+                    <div class="usage-step">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h4 class="step-title">Cleanse</h4>
+                            <p class="step-description">Start with clean, dry skin. Gently cleanse your face with your preferred cleanser and pat dry.</p>
+                        </div>
+                    </div>
+                    <div class="usage-step">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h4 class="step-title">Apply</h4>
+                            <p class="step-description">Take a small amount (pea-sized) and dot it on your forehead, cheeks, nose, and chin.</p>
+                        </div>
+                    </div>
+                    <div class="usage-step">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h4 class="step-title">Massage</h4>
+                            <p class="step-description">Gently massage in upward circular motions until fully absorbed. Don't forget your neck!</p>
+                        </div>
+                    </div>
+                    <div class="usage-step">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h4 class="step-title">Repeat</h4>
+                            <p class="step-description">Use morning and night for best results. Can be used under makeup as a primer.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-column" data-aos="fade-up">
+                <h3>About</h3>
+                <ul>
+                    <li><a class="azoLig" href="#story">Our Story</a></li>
+                    <li><a class="azoLig" href="#promise">Our Promise</a></li>
+                    <li><a class="azoLig" href="#shipping">Shipping / Returns</a></li>
+                    <li><a class="azoLig" href="#faq">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="100">
+                <h3>More Info</h3>
+                <ul>
+                    <li><a class="azoLig" href="#greenery">The Greenery</a></li>
+                    <li><a class="azoLig" href="#glossary">Skin Glossary</a></li>
+                    <li><a class="azoLig" href="#terms">Terms of Use</a></li>
+                    <li><a class="azoLig" href="#privacy">Privacy Policy</a></li>
+                    <li><a class="azoLig" href="#ccpa">CCPA</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="200">
+                <h3>Get in Touch</h3>
+                <p class="azoLig">Have a question? Want to just say hello? Send us a message anytime at <a
+                        href="mailto:hello@lumaandleaf.com"
+                        style="color: var(--green-primary);">hello@lumaandleaf.com</a></p>
+                <br />
+                <p class="azoLig">
+                    The information and products on this site have not been evaluated by the FDA. The products are not
+                    intended to Diagnose, treat, cure or prevent any disease.
+                </p>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="300">
+                <h3>All of the Tea None of the Spam.</h3>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter Email Address" required>
+                    <button type="submit" class="btn btn-white btn-signup">Sign Up &nbsp;<i
+                            class="fa fa-angle-right"></i></button>
+                </form>
+
+                <div class="footer-sub-column">
+                    <div class="footerLogo">
+                        <a href="index.html">
+                            <img src="assets/images/Path 8341.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="copyright">
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                            <a href="#" aria-label="Pinterest">
+                                <i class="fa-brands fa-pinterest-p"></i>
+                            </a>
+                        </div>
+                        <p class="azoLig">2025 Luma & Leaf. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

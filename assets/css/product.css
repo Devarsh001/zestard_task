@@ -1,0 +1,422 @@
+/* Additional styles specific to product page */
+.product-details-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 60px;
+}
+
+.product-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+/* Product Gallery */
+.product-gallery {
+  display: flex;
+  gap: 20px;
+}
+
+.thumbnail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.thumbnail.active {
+  border-color: var(--green-primary);
+}
+
+.thumbnail:hover {
+  border-color: var(--green-primary);
+  opacity: 0.8;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main-image {
+  background: var(--light-bg);
+  overflow: hidden;
+  max-height: 500px;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Product Info */
+.product-details-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.product-title {
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--black);
+}
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stars {
+  color: var(--green-primary);
+  font-size: 16px;
+}
+
+.rating-text {
+  font-size: 13px;
+  color: var(--dark-gray);
+}
+
+.product-price-large {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--green-primary);
+}
+
+.product-description {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+
+.product-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.quantity-btn {
+  width: 40px;
+  height: 40px;
+  background: var(--white);
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.quantity-btn:hover {
+  background: var(--light-bg);
+}
+
+.quantity-value {
+  width: 50px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  flex: 1;
+  height: 50px;
+  background: var(--green-primary);
+  color: var(--white);
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: var(--black);
+  transform: translateY(-2px);
+}
+
+/* Product Details Tabs */
+.product-tabs {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 40px;
+  margin-bottom: 80px;
+}
+
+.tabs-header {
+  display: flex;
+  gap: 40px;
+  border-bottom: 2px solid #e5e5e5;
+  margin-bottom: 30px;
+}
+
+.tab-btn {
+  padding: 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  position: relative;
+  color: var(--dark-gray);
+  transition: color 0.3s ease;
+}
+
+.tab-btn.active {
+  color: var(--green-primary);
+}
+
+.tab-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--green-primary);
+}
+
+.tab-content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ingredients-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.ingredient-item {
+  padding: 20px;
+  background: var(--light-bg);
+  border-radius: 8px;
+}
+
+.ingredient-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--green-primary);
+}
+
+.ingredient-item p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dark-gray);
+}
+
+/* Reviews */
+.reviews-summary {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: var(--light-bg);
+  border-radius: 12px;
+}
+
+.average-rating {
+  text-align: center;
+}
+
+.average-rating .big-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--green-primary);
+}
+
+.review-item {
+  padding: 25px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.reviewer-name {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.review-date {
+  font-size: 13px;
+  color: #999;
+}
+
+/* Key Benefits Section */
+.key-benefits-section {
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.key-benefits-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10 px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+}
+
+.benefit-item {
+  padding: 2px 0;
+  font-size: 14px;
+  color: var(--dark-gray);
+}
+
+.benefit-icon {
+  color: var(--green-primary);
+  margin-right: 10px;
+}
+
+/* Tab Content Headings */
+.tab-heading {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: var(--green-primary);
+}
+
+.tab-paragraph {
+  line-height: 1.8;
+  color: var(--dark-gray);
+  margin-bottom: 20px;
+}
+
+.tab-paragraph-last {
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+
+/* Ingredients Tab */
+.ingredients-heading {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: var(--green-primary);
+}
+
+/* Reviews Tab */
+.reviews-summary-flex {
+  flex: 1;
+}
+
+.reviews-heading {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.reviews-description {
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+
+.average-rating-stars {
+  margin: 10px 0;
+}
+
+.average-rating-text {
+  font-size: 13px;
+  color: var(--dark-gray);
+}
+
+.review-stars {
+  margin: 5px 0;
+}
+
+.review-text {
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+
+/* Usage Tab */
+.usage-heading {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: var(--green-primary);
+}
+
+.usage-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.usage-step {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--green-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.step-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.step-description {
+  line-height: 1.8;
+  color: var(--dark-gray);
+}
+

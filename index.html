@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Natural, Plant-Powered Beauty - Skincare formulated without harmful ingredients">
+    <title>Luma Leaf - Natural Plant-Powered Beauty</title>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+
+    <!-- Header -->
+    <header class="site-header">
+        <!-- Announcement Bar -->
+        <div class="announcement-bar">
+            SKIP IT GOOD - FREE SHIPPING OVER $60
+            <span class="close-btn" onclick="this.parentElement.style.display='none'">
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+        </div>
+        <div class="header-container">
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+
+            <!-- Mobile Menu Overlay -->
+            <div class="mobile-menu-overlay"></div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu">
+                <div class="mobile-menu-content">
+                    <div class="mobile-menu-item">
+                        <div class="mobile-menu-header">
+                            <span>SHOP</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="mobile-submenu">
+                            <div class="mobile-submenu-section">
+                                <h4>By Category</h4>
+                                <ul>
+                                    <li><a href="#shop-all">Shop All</a></li>
+                                    <li><a href="#cleansers">Cleansers</a></li>
+                                    <li><a href="#serums">Serums</a></li>
+                                    <li><a href="#moisturizers">Moisturizers</a></li>
+                                    <li><a href="#mists">Mists</a></li>
+                                </ul>
+                            </div>
+                            <div class="mobile-submenu-section">
+                                <h4>By Collection</h4>
+                                <ul>
+                                    <li><a href="#illuminating">Illuminating</a></li>
+                                    <li><a href="#clearing">Clearing</a></li>
+                                    <li><a href="#soothing">Soothing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mobile-menu-item">
+                        <div class="mobile-menu-header">
+                            <span>ABOUT</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="mobile-submenu">
+                            <div class="mobile-submenu-section">
+                                <ul>
+                                    <li><a href="#our-story">Our Story</a></li>
+                                    <li><a href="#our-promise">Our Promise</a></li>
+                                    <li><a href="#our-beliefs">Our Beliefs</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mobile-menu-item">
+                        <a href="#greenery" class="mobile-menu-link">THE GREENERY</a>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="nav-left">
+                <div class="nav-item-wrapper">
+                    <a href="#shop" class="nav-item">
+                        Shop
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-columns">
+                            <div class="dropdown-column">
+                                <h3>By Category</h3>
+                                <ul>
+                                    <li><a href="#shop-all">Shop All</a></li>
+                                    <li><a href="#cleansers">Cleansers</a></li>
+                                    <li><a href="#serums">Serums</a></li>
+                                    <li><a href="#moisturizers">Moisturizers</a></li>
+                                    <li><a href="#mists">Mists</a></li>
+                                </ul>
+                            </div>
+                            <div class="dropdown-column">
+                                <h3>By Collection</h3>
+                                <ul>
+                                    <li><a href="#illuminating">Illuminating</a></li>
+                                    <li><a href="#clearing">Clearing</a></li>
+                                    <li><a href="#soothing">Soothing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-item-wrapper">
+                    <a href="#about" class="nav-item">
+                        About
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-columns">
+                            <div class="dropdown-column">
+                                <ul>
+                                    <li><a href="#our-story">Our Story</a></li>
+                                    <li><a href="#our-promise">Our Promise</a></li>
+                                    <li><a href="#our-beliefs">Our Beliefs</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#greenery">The Greenery</a>
+            </nav>
+
+            <div class="site-logo">
+                <a href="index.html">
+                    <img src="assets/images/Logo.svg" alt="">
+                </a>
+            </div>
+
+            <div class="site-logo-mb">
+                <a href="index.html">
+                    <img src="assets/images/logoMB.svg" alt="">
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <button class="icon-btn" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn" aria-label="Account">
+                    <i class="fa-regular fa-circle-user"></i>
+                </button>
+                <button class="icon-btn" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="belyTitle">Natural,<br>Plant-<br>Powered<br>Beauty</h1>
+            <button class="btn btn-white">Shop Now &nbsp;<i class="fa fa-angle-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <p class="azoMed">Skincare as Nature Intended.<br />Formulated without parabens, sulfates, harmful
+            alcohols,<br />synthetic
+            dyes, artificial fragrances, animal products,<br />animal testing, and other bad stuff.</p>
+
+        <div class="values-grid">
+            <div class="value-item" data-aos="fade-up">
+                <img src="assets/images/vegan.svg" alt="">
+            </div>
+
+            <div class="value-item" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/Squaeky.svg" alt="">
+            </div>
+
+            <div class="value-item d-none" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/images/skin-type.svg" alt="">
+            </div>
+
+            <div class="value-item" data-aos="fade-up" data-aos-delay="300">
+                <img src="assets/images/sustainability.svg" alt="">
+            </div>
+
+            <div class="value-item" data-aos="fade-up" data-aos-delay="400">
+                <img src="assets/images/spectrum.svg" alt="">
+            </div>
+
+            <div class="value-item d-none" data-aos="fade-up" data-aos-delay="400">
+                <img src="assets/images/bad-stuff.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="section-header">
+            <div class="section-icon">
+                <img src="assets/images/leave.svg" alt="">
+            </div>
+            <h2>Shop Our Skin-Loving Lineup</h2>
+            <p class="azoLig">Skincare formulated by hydrated, nourished, that-good-looking skin.</p>
+        </div>
+
+        <div class="products-slider swiper">
+            <div class="swiper-wrapper">
+                <!-- Product 1 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up">
+                        <div class="product-image">
+                            <img src="assets/images/L&L_Website_lineup2.png" alt="">
+                        </div>
+                        <div class="product-info">
+                            <h3>Relief & Repair Moisturizer</h3>
+                            <p class="azoLig">A moisturizer for dry, sensitive skin that seriously hydrates and soothes.
+                            </p>
+                            <div class="product-footer">
+                                <span class="product-price">$0.00</span>
+                                <button class="btn btn-black">Add to Cart &nbsp;<i
+                                        class="fa fa-angle-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-badge">
+                                <img src="assets/images/Group 2507.svg" alt="">
+                            </div>
+                            <div class="product-image">
+                                <img src="assets/images/L&L_Website_lineup1.png" alt="">
+                            </div>
+                            <div class="product-info">
+                                <h3>Afterglow Serum</h3>
+                                <p class="azoLig">A glow-inducing, antioxidant-infused serum that's gentle on skin.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">$0.00</span>
+                                    <button class="btn btn-black">Add to Cart &nbsp;<i
+                                            class="fa fa-angle-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="product-image">
+                                <img src="assets/images/L&L_Website_lineup3.png" alt="">
+                            </div>
+                            <div class="product-info">
+                                <h3>Clean Slate Serum</h3>
+                                <p class="azoLig">A purifying, oil-free serum that clears the way for glowy skin.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">$0.00</span>
+                                    <button class="btn btn-black">Add to Cart &nbsp;<i
+                                            class="fa fa-angle-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up">
+                        <div class="product-image">
+                            <img src="assets/images/L&L_Website_lineup2.png" alt="">
+                        </div>
+                        <div class="product-info">
+                            <h3>Relief & Repair Moisturizer</h3>
+                            <p class="azoLig">A moisturizer for dry, sensitive skin that seriously hydrates and soothes.
+                            </p>
+                            <div class="product-footer">
+                                <span class="product-price">$0.00</span>
+                                <button class="btn btn-black">Add to Cart &nbsp;<i
+                                        class="fa fa-angle-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-badge">
+                                <img src="assets/images/Group 2507.svg" alt="">
+                            </div>
+                            <div class="product-image">
+                                <img src="assets/images/L&L_Website_lineup1.png" alt="">
+                            </div>
+                            <div class="product-info">
+                                <h3>Afterglow Serum</h3>
+                                <p class="azoLig">A glow-inducing, antioxidant-infused serum that's gentle on skin.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">$0.00</span>
+                                    <button class="btn btn-black">Add to Cart &nbsp;<i
+                                            class="fa fa-angle-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="swiper-slide">
+                    <a href="product-details.html">
+                        <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="product-image">
+                                <img src="assets/images/L&L_Website_lineup3.png" alt="">
+                            </div>
+                            <div class="product-info">
+                                <h3>Clean Slate Serum</h3>
+                                <p class="azoLig">A purifying, oil-free serum that clears the way for glowy skin.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">$0.00</span>
+                                    <button class="btn btn-black">Add to Cart &nbsp;<i
+                                            class="fa fa-angle-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+
+        <div class="btn-center">
+            <button class="btn btn-green btn-center">Shop All &nbsp;<i class="fa fa-angle-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Split Content Section - No Stress -->
+    <section class="split-content">
+        <div class="split-image" data-aos="fade-right"></div>
+        <div class="split-text" data-aos="fade-left">
+            <h2 class="belyTitle">No Stress.<br>Just Great<br>Skin.</h2>
+            <p class="azoLig">All too often, skincare can be complicated, confusing, and costly. With endless products
+                making all kinds of claims, and ingredients you need an advanced degree to figure out. Finding what
+                works for you usually means trial and error, then more of the same.</p><br />
+            <p class="azoLig">Enter Luma & Leaf. We’re here to give you products that work, that are sensitive-safe,
+                without harmful ingredients. Luma & Leaf combines the power of plants with the promise of science, to
+                deliver gorgeous results for all skin types. Keeping you hydrated, radiant, and feeling like your best
+                self, period.</p>
+            <button class="btn btn-green">Our Story &nbsp;<i class="fa fa-angle-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Plant Power Section -->
+    <section class="plant-power-section">
+        <div class="plant-power-grid">
+            <div class="plant-power-content" data-aos="fade-right">
+                <h2 class="belyTitle">Plant Power<br>to the People</h2>
+                <p class="azoMed">Our products contain plants with benefits.<br /> Like broad-spectrum cannabidiol,
+                    a.k.a. CBD.</p>
+            </div>
+
+            <div class="feature-list">
+                <div class="features-slider">
+                    <div class="feature-item">
+                        <img src="assets/images/PlantPower1.svg" alt="" class="d-none">
+                        <div class="feature-text">
+                            <h2>Formula-First</h2>
+                            <p class="azoLig">
+                                We pair powerful ingredients - like vitamin C, squalene, hyaluronic acid, and bakuchiol
+                                - with
+                                broad-spectrum cannabidiol to help relieve a variety of skin issues and renew skin’s
+                                health.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <img src="assets/images/PlantPower2.svg" alt="" class="d-none">
+                        <div class="feature-text">
+                            <h2>Sensitive-Safe</h2>
+                            <p class="azoLig">
+                                CBD’s calming and anti-inflammatory properties help soothe skin without giving it extra
+                                stress.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <img src="assets/images/PlantPower3.svg" alt="" class="d-none">
+                        <div class="feature-text">
+                            <h2>Third-Party Tested</h2>
+                            <p class="azoLig">
+                                Our organically grown broad-spectrum cannabidiol will always have a Certificate of
+                                Analysis by third-party
+                                labs, to ensure all the benefits of CBD without the high of THC.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dots -->
+                <div class="feature-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Making Difference Section -->
+    <section class="difference-section">
+        <div class="difference-content" data-aos="fade-right">
+            <h2>How We Make it Matters</h2>
+            <p>Giving you your best skin ever means using only the best stuff. The entire Luma & Leaf line is made with
+                the highest quality, sustainably-sourced, clean ingredients. Formulated without parabens, sulfates,
+                harmful alcohols, synthetic dyes, artificial fragrances, animal products, animal testing, and other bad
+                stuff. So we can all feel great about making you look amazing.</p>
+            <button href="#learn" class="btn btn-green">More good stuff &nbsp;<i class="fa fa-angle-right"></i></button>
+        </div>
+        <div class="split-image" data-aos="fade-left"></div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section">
+        <div class="section-header">
+            <div class="section-icon">
+                <img src="assets/images/Group 2538.svg" alt="">
+            </div>
+            <h2>Our Collections</h2>
+            <p>We've created three collections that reach out to everybody's skincare needs.</p>
+        </div>
+
+        <div class="collections-grid">
+            <div class="collections-slider">
+                <div class="collection-item">
+                    <img src="assets/images/Collection1.svg" class="img-default" alt="">
+                    <img src="assets/images/L&L_Website_lineup1.png" class="img-hover" alt="">
+                </div>
+                <div class="collection-item">
+                    <img src="assets/images/Collection2.svg" class="img-default" alt="">
+                    <img src="assets/images/L&L_Website_lineup3.png" class="img-hover" alt="">
+                </div>
+                <div class="collection-item">
+                    <img src="assets/images/Collection3.svg" class="img-default" alt="">
+                    <img src="assets/images/L&L_Website_lineup2.png" class="img-hover" alt="">
+                </div>
+            </div>
+
+            <!-- Dots -->
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <div class="btn-center">
+            <button class="btn btn-green btn-center">Shop All &nbsp;<i class="fa fa-angle-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Press Section -->
+    <section class="press-section">
+        <h2>Word on the Street!</h2>
+        <div class="press-logos">
+            <div class="d-none" data-aos="fade-up">
+                <img src="assets/images/Group 2531.png" alt="">
+            </div>
+            <div class="d-none" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/Group 2531.png" alt="">
+            </div>
+            <div class="d-none-mb" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/Group 2660.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Content Section - No Stress -->
+    <section class="split-content">
+        <div class="split-image2" data-aos="fade-right"></div>
+        <div class="split-text" data-aos="fade-left">
+            <h2 class="belyTitle">Making a <br /> Difference</h2>
+            <p class="azoLig">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In quis pellentesque ipsum. Nulla
+                tincidunt eros vel odio scelerisque, sed tristique orci ultricies. Cras in vehicula mauris. In massa
+                lacus, vehicula nec ultrices eget, dapibus eu lacus. Nam nec fermentum nunc, non imperdiet quam. </p>
+            <br />
+            <p class="azoLig">Since 2014, InHerShoes has supported thousands of girls to be 1% more courageous while
+                positively impacting their communities in the process. We’ve partnered with InHerShoes to help give
+                back. That’s why we have pledged to donate 5% of our annual revenue.</p>
+            <button class="btn btn-green">Learn More &nbsp;<i class="fa fa-angle-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Greenery Section -->
+    <section class="greenery-section">
+        <div class="section-header">
+            <div class="section-icon">
+                <img src="assets/images/The Greenery.svg" alt="">
+            </div>
+            <h2>The Greenery</h2>
+            <p class="azoLig">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam bibendum interdum ex.
+            </p>
+        </div>
+
+        <div class="greenery-grid">
+            <div class="greenery-slider">
+                <!-- 1 -->
+                <div class="greenery-item" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="assets/images/L&L_Website_collections1.png" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3>3 Recipes You’ll Love, Inspired by Nature’s Goodness</h3>
+                        <p class="azoLig">
+                            Skincare so good, you’ll want to eat it. Just kidding. Don’t do that, even if that
+                            ingredient list does look like a plant-based recipe from your Pinterest dreams.
+                        </p>
+                        <button class="btn btn-black">Read More &nbsp;<i class="fa fa-angle-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="greenery-item" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="assets/images/FullLineup_Repurposed4.png" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3>5 Ideas for Repurposing Those Beautiful Bottles You Just Can’t Part With</h3>
+                        <p class="azoLig">
+                            You may have already noticed that Luma & Leaf is a different kind of skincare company. We
+                            are committed to a core set of values that shape everything we do for you.
+                        </p>
+                        <button class="btn btn-black">Read More &nbsp;<i class="fa fa-angle-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="greenery-item" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="assets/images/Copy of DeshleeCouch_Lifestyle3.png" alt="">
+                    </div>
+                    <div class="product-info">
+                        <h3>How to Take Your Skincare Routine On A World Tour</h3>
+                        <p class="azoLig">
+                            After countless days spent inside, longing to hop on a plane to a much-needed getaway has
+                            basically become a daily occurrence. But until then, we’ll just have to dream.
+                        </p>
+                        <button class="btn btn-black">Read More &nbsp;<i class="fa fa-angle-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dots -->
+            <div class="greenery-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <div class="">
+            <button class="btn btn-green btn-center">
+                Enter the greenery &nbsp;<i class="fa fa-angle-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section">
+        <div class="instagram-grid">
+            <div class="instagram-intro" data-aos="fade-right">
+                <i class="fa-brands fa-instagram fa-3x"></i>
+                <h2 class="">Join the Clean<br>Skin Crew on IG</h2>
+                <p class="azoLig">Follow us at <a href="#">@lumaleafbeauty</a> for skincare <br />advice, good news, and
+                    bright vibes.</p>
+            </div>
+
+            <div class="instagram-item" data-aos="fade-up">
+                <img src="assets/images/IG_post1.png" alt="">
+            </div>
+
+            <div class="instagram-item" data-aos-delay="100">
+                <img src="assets/images/IG_post2.png" alt="">
+            </div>
+
+            <div class="instagram-item" data-aos-delay="200">
+                <img src="assets/images/IG_post3.png" alt="">
+            </div>
+
+            <div class="instagram-item" data-aos-delay="300">
+                <img src="assets/images/IG_post4.png" alt="">
+            </div>
+
+            <div class="instagram-item" data-aos-delay="400">
+                <img src="assets/images/IG_post5.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2 class="belyTitle" data-aos="fade-up">Ready to Hydrate?</h2>
+        <button class="btn btn-green btn-center " data-aos="fade-up" data-aos-delay="100">Shop Now&nbsp;<i
+                class="fa fa-angle-right"></i></button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-column" data-aos="fade-up">
+                <h3>About</h3>
+                <ul>
+                    <li><a class="azoLig" href="#story">Our Story</a></li>
+                    <li><a class="azoLig" href="#promise">Our Promise</a></li>
+                    <li><a class="azoLig" href="#shipping">Shipping / Returns</a></li>
+                    <li><a class="azoLig" href="#faq">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="100">
+                <h3>More Info</h3>
+                <ul>
+                    <li><a class="azoLig" href="#greenery">The Greenery</a></li>
+                    <li><a class="azoLig" href="#glossary">Skin Glossary</a></li>
+                    <li><a class="azoLig" href="#terms">Terms of Use</a></li>
+                    <li><a class="azoLig" href="#privacy">Privacy Policy</a></li>
+                    <li><a class="azoLig" href="#ccpa">CCPA</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="200">
+                <h3>Get in Touch</h3>
+                <p class="azoLig">Have a question? Want to just say hello? Send us a message anytime at <a
+                        href="mailto:hello@lumaandleaf.com"
+                        style="color: var(--green-primary);">hello@lumaandleaf.com</a></p>
+                <br />
+                <p class="azoLig">
+                    The information and products on this site have not been evaluated by the FDA. The products are not
+                    intended to Diagnose, treat, cure or prevent any disease.
+                </p>
+            </div>
+
+            <div class="footer-column" data-aos="fade-up" data-aos-delay="300">
+                <h3>All of the Tea None of the Spam.</h3>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter Email Address" required>
+                    <button type="submit" class="btn btn-white btn-signup">Sign Up &nbsp;<i
+                            class="fa fa-angle-right"></i></button>
+                </form>
+
+                <div class="footer-sub-column">
+                    <div class="footerLogo">
+                        <a href="index.html">
+                            <img src="assets/images/Path 8341.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="copyright">
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                            <a href="#" aria-label="Pinterest">
+                                <i class="fa-brands fa-pinterest-p"></i>
+                            </a>
+                        </div>
+                        <p class="azoLig">2025 Luma & Leaf. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

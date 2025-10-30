@@ -1,0 +1,288 @@
+@media (max-width: 1024px) {
+  .split-content,
+  .difference-section {
+    grid-template-columns: 1fr;
+  }
+
+  .split-text,
+  .difference-content {
+    padding: 60px 40px;
+  }
+
+  .plant-power-grid {
+    gap: 30px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Typography adjustments */
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 16px;
+  }
+
+  .belyTitle {
+    font-size: 46px;
+  }
+  .azoMed {
+    font-size: 18px;
+  }
+  .azoLig {
+    font-size: 14px;
+  }
+
+  /* Utility */
+  .d-none {
+    display: none;
+  }
+
+  /* Section padding */
+  .values-section,
+  .products-section,
+  .instagram-section,
+  .plant-power-section,
+  .collections-section,
+  .greenery-section {
+    padding: 40px 30px;
+  }
+
+  /* Hero */
+  .hero-section {
+    height: 500px;
+    background: url(../images/HeroImageMB.png) center/cover;
+  }
+
+  .hero-content {
+    left: 50%;
+    transform: translateX(-50%) !important;
+    right: 0;
+    width: fit-content;
+    top: 180px;
+  }
+
+  /* Navigation */
+  .mobile-menu-btn,
+  .site-logo-mb,
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-left,
+  .site-logo {
+    display: none;
+  }
+
+  .site-logo {
+    position: static;
+    transform: none;
+  }
+
+  .site-logo-mb {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Layout adjustments */
+  .difference-section > *:nth-child(1) {
+    order: 2;
+  }
+
+  .split-image,
+  .split-image2 {
+    height: 390px;
+  }
+
+  .values-grid {
+    gap: 30px;
+  }
+
+  .value-item {
+    flex: 0 0 calc(50% - 15px);
+  }
+
+  .greenery-grid,
+  .instagram-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .press-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .plant-power-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Mobile sliders with shared styles */
+  .features-slider,
+  .collections-slider,
+  .greenery-slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 15px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .features-slider::-webkit-scrollbar,
+  .collections-slider::-webkit-scrollbar,
+  .greenery-slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .feature-list {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .feature-item,
+  .greenery-item {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+  }
+
+  .feature-item {
+    border-radius: 10px;
+  }
+
+  .greenery-item {
+    background: var(--light-bg);
+    border-radius: 10px;
+  }
+
+  .collections-slider img {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    border-radius: 10px;
+  }
+
+  /* Dots styling - grouped */
+  .feature-dots,
+  .slider-dots,
+  .greenery-dots {
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  .slider-dots {
+    margin-top: 10px;
+  }
+
+  .feature-dots .dot,
+  .slider-dots .dot,
+  .greenery-dots .dot {
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    margin: 0 4px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+  }
+
+  .feature-dots .dot,
+  .greenery-dots .dot {
+    background-color: #ccc;
+  }
+
+  .slider-dots .dot {
+    background-color: var(--light-bg);
+  }
+
+  .feature-dots .dot.active,
+  .slider-dots .dot.active,
+  .greenery-dots .dot.active {
+    background-color: var(--green-primary);
+  }
+
+  /* Footer */
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* Product Mediaquery CSS */
+  .product-details-page {
+    padding: 0 20px;
+    margin: 20px auto;
+  }
+
+  .product-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .product-gallery {
+    flex-direction: column-reverse;
+  }
+
+  .thumbnail-list {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .thumbnail {
+    flex-shrink: 0;
+  }
+
+  .main-image {
+    min-height: 350px;
+    padding: 20px;
+  }
+
+  .product-title {
+    font-size: 28px;
+  }
+
+  .product-price-large {
+    font-size: 26px;
+  }
+
+  .product-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .quantity-selector {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .add-to-cart-btn {
+    width: 100%;
+  }
+
+  .tabs-header {
+    gap: 20px;
+    overflow-x: auto;
+  }
+
+  .tab-btn {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .ingredients-list {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-summary {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
